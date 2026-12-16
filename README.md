@@ -3,7 +3,6 @@
 Зайцев Анатолий Дмитриевич  
 4ИСИП-1023
 
-[WatchList](https://luv3wq.github.io/optimization/) · [index.php](WatchList/index.php) · [Скачать сайт](уп/WatchList.zip)
 
 ## Учебная практика
 
